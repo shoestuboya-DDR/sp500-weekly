@@ -3,9 +3,9 @@
     "name": "eMAXIS Slim 米国株式(S&P500)",
     "isin": "JP90C000GKC6"
   },
-  "generated_at": "2026-12-29T16:18:28+09:00",
-  "source_latest_date": "2026-12-28",
-  "source_row_count": 2070,
+  "generated_at": "2026-12-30T15:43:11+09:00",
+  "source_latest_date": "2026-12-29",
+  "source_row_count": 2071,
   "alert_threshold_pct": -5.0,
   "caution_threshold_pct": -4.0,
   "display_weeks": 52,
@@ -13,11 +13,11 @@
   "weeks": [
     {
       "week": "2026-W53",
-      "date": "2026-12-28",
-      "price": 44419,
+      "date": "2026-12-29",
+      "price": 44579,
       "prev_date": "2026-12-25",
       "prev_price": 44417,
-      "change_pct": 0.0,
+      "change_pct": 0.36,
       "alert": false,
       "caution": false,
       "is_partial": true
